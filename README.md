@@ -1,4 +1,4 @@
-# PACAP-engages-distinct-signaling-programs-across-cortical-neuronal-and-non-neuronal-cell-types
+# Functionally distinct cortical neuronal and non-neuronal cell populations exhibit divergent neuropeptide signaling mechanisms
 
 System requirements:
 - Codes were written with Windows 10 and 11 and MATLAB R2022a
