@@ -1,3 +1,6 @@
+%code written by the MelzerLab and published in Heimbach et al 2026
+
+
 %% Astrocyte follow-up analysis with bleaching correction
 % - Loads any number of conditions from selected folders
 % - Each folder contains .mat files with variables:
