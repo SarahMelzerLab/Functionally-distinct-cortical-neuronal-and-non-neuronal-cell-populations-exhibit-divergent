@@ -1,3 +1,5 @@
+%code written by the MelzerLab and published in Heimbach et al 2026
+
 % move all analysis.mat files for drug application into a folder 'analysis'
 % with the subfolders 'Peptide' and 'ctrl'
 
