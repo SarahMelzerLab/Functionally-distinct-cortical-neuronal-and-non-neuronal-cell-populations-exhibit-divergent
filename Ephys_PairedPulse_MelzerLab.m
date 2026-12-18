@@ -1,3 +1,5 @@
+%code written by the MelzerLab and published in Heimbach et al 2026
+
 %%variables
 close all
 clear
